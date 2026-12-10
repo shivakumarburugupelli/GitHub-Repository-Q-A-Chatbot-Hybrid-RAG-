@@ -38,7 +38,7 @@ if st.button("Load repository"):
             response = requests.post(
                 f"{API_URL}/load",
                 json={"github_url": github_url.strip()},
-                timeout=60,
+                timeout=100,
             )
 
             if response.ok:
